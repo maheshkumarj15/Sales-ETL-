@@ -1,0 +1,242 @@
+[
+ {
+  "product_id": 101,
+  "product_name": "Stationery Item 1",
+  "category": "Stationery",
+  "price": 80
+ },
+ {
+  "product_id": 102,
+  "product_name": "Stationery Item 2",
+  "category": "Stationery",
+  "price": 310
+ },
+ {
+  "product_id": 103,
+  "product_name": "Stationery Item 3",
+  "category": "Stationery",
+  "price": 70
+ },
+ {
+  "product_id": 104,
+  "product_name": "Stationery Item 4",
+  "category": "Stationery",
+  "price": 20
+ },
+ {
+  "product_id": 105,
+  "product_name": "Stationery Item 5",
+  "category": "Stationery",
+  "price": 220
+ },
+ {
+  "product_id": 106,
+  "product_name": "Stationery Item 6",
+  "category": "Stationery",
+  "price": 270
+ },
+ {
+  "product_id": 107,
+  "product_name": "Stationery Item 7",
+  "category": "Stationery",
+  "price": 130
+ },
+ {
+  "product_id": 108,
+  "product_name": "Stationery Item 8",
+  "category": "Stationery",
+  "price": 270
+ },
+ {
+  "product_id": 109,
+  "product_name": "Stationery Item 9",
+  "category": "Stationery",
+  "price": 130
+ },
+ {
+  "product_id": 110,
+  "product_name": "Stationery Item 10",
+  "category": "Stationery",
+  "price": 240
+ },
+ {
+  "product_id": 111,
+  "product_name": "Kitchen Item 1",
+  "category": "Kitchen",
+  "price": 1060
+ },
+ {
+  "product_id": 112,
+  "product_name": "Kitchen Item 2",
+  "category": "Kitchen",
+  "price": 1560
+ },
+ {
+  "product_id": 113,
+  "product_name": "Kitchen Item 3",
+  "category": "Kitchen",
+  "price": 1620
+ },
+ {
+  "product_id": 114,
+  "product_name": "Kitchen Item 4",
+  "category": "Kitchen",
+  "price": 540
+ },
+ {
+  "product_id": 115,
+  "product_name": "Kitchen Item 5",
+  "category": "Kitchen",
+  "price": 1890
+ },
+ {
+  "product_id": 116,
+  "product_name": "Kitchen Item 6",
+  "category": "Kitchen",
+  "price": 1690
+ },
+ {
+  "product_id": 117,
+  "product_name": "Kitchen Item 7",
+  "category": "Kitchen",
+  "price": 490
+ },
+ {
+  "product_id": 118,
+  "product_name": "Kitchen Item 8",
+  "category": "Kitchen",
+  "price": 1450
+ },
+ {
+  "product_id": 119,
+  "product_name": "Kitchen Item 9",
+  "category": "Kitchen",
+  "price": 1450
+ },
+ {
+  "product_id": 120,
+  "product_name": "Kitchen Item 10",
+  "category": "Kitchen",
+  "price": 2320
+ },
+ {
+  "product_id": 121,
+  "product_name": "Electronics Item 1",
+  "category": "Electronics",
+  "price": 10860
+ },
+ {
+  "product_id": 122,
+  "product_name": "Electronics Item 2",
+  "category": "Electronics",
+  "price": 5170
+ },
+ {
+  "product_id": 123,
+  "product_name": "Electronics Item 3",
+  "category": "Electronics",
+  "price": 3700
+ },
+ {
+  "product_id": 124,
+  "product_name": "Electronics Item 4",
+  "category": "Electronics",
+  "price": 7410
+ },
+ {
+  "product_id": 125,
+  "product_name": "Electronics Item 5",
+  "category": "Electronics",
+  "price": 7580
+ },
+ {
+  "product_id": 126,
+  "product_name": "Electronics Item 6",
+  "category": "Electronics",
+  "price": 4990
+ },
+ {
+  "product_id": 127,
+  "product_name": "Electronics Item 7",
+  "category": "Electronics",
+  "price": 8650
+ },
+ {
+  "product_id": 128,
+  "product_name": "Electronics Item 8",
+  "category": "Electronics",
+  "price": 9790
+ },
+ {
+  "product_id": 129,
+  "product_name": "Electronics Item 9",
+  "category": "Electronics",
+  "price": 8310
+ },
+ {
+  "product_id": 130,
+  "product_name": "Electronics Item 10",
+  "category": "Electronics",
+  "price": 3850
+ },
+ {
+  "product_id": 131,
+  "product_name": "Sports Item 1",
+  "category": "Sports",
+  "price": 4630
+ },
+ {
+  "product_id": 132,
+  "product_name": "Sports Item 2",
+  "category": "Sports",
+  "price": 4250
+ },
+ {
+  "product_id": 133,
+  "product_name": "Sports Item 3",
+  "category": "Sports",
+  "price": 2590
+ },
+ {
+  "product_id": 134,
+  "product_name": "Sports Item 4",
+  "category": "Sports",
+  "price": 2110
+ },
+ {
+  "product_id": 135,
+  "product_name": "Sports Item 5",
+  "category": "Sports",
+  "price": 4880
+ },
+ {
+  "product_id": 136,
+  "product_name": "Sports Item 6",
+  "category": "Sports",
+  "price": 3970
+ },
+ {
+  "product_id": 137,
+  "product_name": "Sports Item 7",
+  "category": "Sports",
+  "price": 4230
+ },
+ {
+  "product_id": 138,
+  "product_name": "Sports Item 8",
+  "category": "Sports",
+  "price": 1810
+ },
+ {
+  "product_id": 139,
+  "product_name": "Sports Item 9",
+  "category": "Sports",
+  "price": 3340
+ },
+ {
+  "product_id": 140,
+  "product_name": "Sports Item 10",
+  "category": "Sports",
+  "price": 4510
+ }
+]
